@@ -78,7 +78,7 @@ const sf=(title,hook,hookD,scenes,proof,cta,tags,time,cluster)=>({title,hook,hoo
 // ── BRAND DATA (compressed) ──
 const BRANDS=[
   // ── 불닭볶음면 US Market ──
-  {id:"buldak",nm:"불닭볶음면",em:"🔥",c:"#E63E00",cat:"US Market — Spicy Ramen",disabled:false,
+  {id:"buldak",nm:"불닭볶음면",em:"🔥",c:"#E63E00",cat:"US Market — Spicy Ramen",disabled:true,
     def:"Challenge를 넘어 Ritual로.\n미국 소비자의 일상 속 '매운맛이 필요한 순간'에 불닭을 배치한다.",
     str:"Occasion-hook",strL:"오케이션 드리븐 리추얼",lv:"HIGH",
     market:"us",
@@ -169,7 +169,7 @@ const BRANDS=[
     ],
   },
   // ── 탱글 (compressed) ──
-  {id:"tgl",nm:"탱글",em:"🍝",c:"#16803C",cat:"건강한 면의 새 기준",disabled:false,def:"건강한 면의 새 기준.\n'라면 대신 탱글'이 모든 일상의 면 선택지에 들어간다.",str:"Lifestyle-hook",strL:"라이프스타일 어스피레이션",lv:"LOW",
+  {id:"tgl",nm:"탱글",em:"🍝",c:"#16803C",cat:"건강한 면의 새 기준",disabled:true,def:"건강한 면의 새 기준.\n'라면 대신 탱글'이 모든 일상의 면 선택지에 들어간다.",str:"Lifestyle-hook",strL:"라이프스타일 어스피레이션",lv:"LOW",
     tags:["병아리콩 건면","단백질 15g","식이섬유 6g","K-파스타","글로벌 통합","프로틴 파스타","직장인 점심 5분","편의점 한끼","Meal-prep","🌱 비건/식물성","혈당스파이크 대안","야식 대안","키즈 건강 면"],stats:[{k:"단백질",v:"15g/봉지"},{k:"식이섬유",v:"6g"},{k:"핵심 타깃",v:"2530 여성"}],
     prof:{gen:"여성 81% · 남성 19%",age:"30대 32% · 25-29세 20.7%",ch:"온라인·편의점",chI:"🛒",persona:"다이어트 중 면이 먹고 싶은 2530 여성"},
     dp:["다이어트 면","단백질 식단","자취 간편식","편의점 신상"],cep:["💪 다이어트 면 → 건강식 맥락","🔬 단백질 파스타 → 기능 차별화","🏪 편의점 탱글 → 접근성"],strWhy:"'제품 소개'로 시작하면 스와이핑. '내 상황'에서 시작.",
@@ -197,7 +197,7 @@ const BRANDS=[
     ],
   },
   // ── 펄스랩 (compressed) ──
-  {id:"pls",nm:"펄스랩",em:"🥜",c:"#7C3AED",cat:"식물성 단백질 스낵",disabled:false,def:"아무도 모르는 것이 무기.\n의외성으로 시청을 만들고, 시청으로 인지를 만든다.",str:"Discovery-hook",strL:"디스커버리 / 호기심 트리거",lv:"ZERO",
+  {id:"pls",nm:"펄스랩",em:"🥜",c:"#7C3AED",cat:"식물성 단백질 스낵",disabled:true,def:"아무도 모르는 것이 무기.\n의외성으로 시청을 만들고, 시청으로 인지를 만든다.",str:"Discovery-hook",strL:"디스커버리 / 호기심 트리거",lv:"ZERO",
     tags:["식물성 단백질","후무스","식물성 너겟","단백질 47g","길트프리"],stats:[{k:"단백질(너겟)",v:"47g/봉지"},{k:"핵심 타깃",v:"30대 여성"},{k:"브랜드 인지",v:"거의 없음"}],
     prof:{gen:"여성 81% · 남성 19%",age:"30대 52.5% · 25-29세 20%",ch:"쿠팡·컬리",chI:"🛒",persona:"건강한 식습관 관심 30대 여성"},
     dp:["단백질 섭취","건강 간식 추천","다이어트 간식","운동 후 간식"],cep:["🔍 브랜드 검색 거의 없음 → 카테고리 진입 필수","😲 삼양에서 이런 것도? → 모회사 레버리지","👩 30대 여성 52.5% → 정밀 타깃팅"],strWhy:"'뭐야 이건?'이 유일한 무기.",
