@@ -1277,7 +1277,7 @@ const Home=({pick,tab,setTab})=>(
     </div>
     <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:12}}>
       {BRANDS.map(b=>{const lv=LvS[b.lv];const dis=b.disabled===true;return(
-        <div key={b.id} onClick={()=>!dis&&pick(b)} style={{background:"#fff",borderRadius:14,padding:"22px 20px",cursor:dis?"not-allowed":"pointer",border:"1px solid #f0f0f0",transition:"all .25s",position:"relative",overflow:"hidden",opacity:dis?0.45:1,filter:dis?"grayscale(0.3)":"none"}}
+        <div key={b.id} onClick={()=>!dis&&pick(b)} style={{background:"#fff",borderRadius:14,padding:"22px 20px",cursor:dis?"not-allowed":"pointer",border:"1px solid #f0f0f0",transition:"all .25s",position:"relative",overflow:"hidden"}}
           onMouseEnter={e=>{if(dis)return;e.currentTarget.style.borderColor=b.c+"30";e.currentTarget.style.boxShadow=`0 8px 28px ${b.c}0A`;e.currentTarget.style.transform="translateY(-2px)"}}
           onMouseLeave={e=>{if(dis)return;e.currentTarget.style.borderColor="#f0f0f0";e.currentTarget.style.boxShadow="none";e.currentTarget.style.transform="none"}}>
           <div style={{position:"absolute",top:0,left:0,right:0,height:3,background:`linear-gradient(90deg,${b.c},${b.c}50)`}}/>
