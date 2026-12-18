@@ -78,7 +78,7 @@ const sf=(title,hook,hookD,scenes,proof,cta,tags,time,cluster)=>({title,hook,hoo
 // ── BRAND DATA (compressed) ──
 const BRANDS=[
   // ── 불닭볶음면 US Market ──
-  {id:"buldak",nm:"불닭볶음면",em:"🔥",c:"#E63E00",cat:"US Market — Spicy Ramen",disabled:true,
+  {id:"buldak",nm:"불닭볶음면",em:"🔥",c:"#E63E00",cat:"US Market — Spicy Ramen",disabled:false,
     def:"Challenge를 넘어 Ritual로.\n미국 소비자의 일상 속 '매운맛이 필요한 순간'에 불닭을 배치한다.",
     str:"Occasion-hook",strL:"오케이션 드리븐 리추얼",lv:"HIGH",
     market:"us",
@@ -98,7 +98,7 @@ const BRANDS=[
     ],
     ideas:[]
   },
-  {id:"1963",nm:"삼양1963",em:"🍜",c:"#D4520A",cat:"프리미엄 국물라면",disabled:true,def:"스토리가 곧 콘텐츠인 제품.\n우지파동 36년의 서사를 알고리즘 위에 올린다.",str:"Story-hook",strL:"스토리텔링 드리븐",lv:"HIGH",
+  {id:"1963",nm:"삼양1963",em:"🍜",c:"#D4520A",cat:"프리미엄 국물라면",disabled:false,def:"스토리가 곧 콘텐츠인 제품.\n우지파동 36년의 서사를 알고리즘 위에 올린다.",str:"Story-hook",strL:"스토리텔링 드리븐",lv:"HIGH",
     tags:["우지 유탕면","36년 만의 복귀","프리미엄 국물","사골육수","한국 최초 라면"],
     stats:[{k:"출시 1개월",v:"700만개"},{k:"자발적 콘텐츠",v:"8,000만뷰"},{k:"팝업 예약",v:"5분 마감"}],
     prof:{gen:"남성 53% · 여성 47%",age:"30대 34% · 40대 31%",ch:"편의점·마트",chI:"🏪",persona:"라면 마니아 + 향수 소비층"},
@@ -141,7 +141,7 @@ const BRANDS=[
     ],
   },
   // ── 맵탱 (compressed) ──
-  {id:"mep",nm:"MEP",em:"🌶️",c:"#DC2626",cat:"매운 국물라면",disabled:true,def:"매운맛 체험이 도파민.\n신라면과 다른 '5가지 매운맛'을 감각으로 증명한다.",str:"Sensory-hook",strL:"감각 리액션 드리븐",lv:"MEDIUM",
+  {id:"mep",nm:"MEP",em:"🌶️",c:"#DC2626",cat:"매운 국물라면",disabled:false,def:"매운맛 체험이 도파민.\n신라면과 다른 '5가지 매운맛'을 감각으로 증명한다.",str:"Sensory-hook",strL:"감각 리액션 드리븐",lv:"MEDIUM",
     tags:["5가지 매운맛","스파이시 펜타곤","정호연","글로벌 MEP","섬세한 매운맛"],stats:[{k:"출시 1개월",v:"300만개"},{k:"글로벌",v:"MEP 론칭"},{k:"모델",v:"정호연"}],
     prof:{gen:"여성 64% · 남성 36%",age:"30대 35% · 40대 27%",ch:"편의점·마트",chI:"🏪",persona:"매운맛 스트레스 해소 탐험가"},
     dp:["매운 라면 추천","스트레스 해소 음식","야식 뭐 먹지","해장 라면"],cep:["🔥 스코빌 비교 → 매운맛 강도","⚔️ 신라면 비교 → 블라인드","🐚 마늘조개 선호 → 맛별 시리즈"],strWhy:"감각 자극 숏폼이 구매 충동을 직접 유발합니다.",
@@ -197,7 +197,7 @@ const BRANDS=[
     ],
   },
   // ── 펄스랩 (compressed) ──
-  {id:"pls",nm:"펄스랩",em:"🥜",c:"#7C3AED",cat:"식물성 단백질 스낵",disabled:true,def:"아무도 모르는 것이 무기.\n의외성으로 시청을 만들고, 시청으로 인지를 만든다.",str:"Discovery-hook",strL:"디스커버리 / 호기심 트리거",lv:"ZERO",
+  {id:"pls",nm:"펄스랩",em:"🥜",c:"#7C3AED",cat:"식물성 단백질 스낵",disabled:false,def:"아무도 모르는 것이 무기.\n의외성으로 시청을 만들고, 시청으로 인지를 만든다.",str:"Discovery-hook",strL:"디스커버리 / 호기심 트리거",lv:"ZERO",
     tags:["식물성 단백질","후무스","식물성 너겟","단백질 47g","길트프리"],stats:[{k:"단백질(너겟)",v:"47g/봉지"},{k:"핵심 타깃",v:"30대 여성"},{k:"브랜드 인지",v:"거의 없음"}],
     prof:{gen:"여성 81% · 남성 19%",age:"30대 52.5% · 25-29세 20%",ch:"쿠팡·컬리",chI:"🛒",persona:"건강한 식습관 관심 30대 여성"},
     dp:["단백질 섭취","건강 간식 추천","다이어트 간식","운동 후 간식"],cep:["🔍 브랜드 검색 거의 없음 → 카테고리 진입 필수","😲 삼양에서 이런 것도? → 모회사 레버리지","👩 30대 여성 52.5% → 정밀 타깃팅"],strWhy:"'뭐야 이건?'이 유일한 무기.",
